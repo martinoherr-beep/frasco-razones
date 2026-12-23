@@ -21,7 +21,7 @@ const CATEGORIES = [
   { id: "amor", label: "Por qué te amo", color: "#f43f5e", bg: "bg-rose-100 text-rose-700" },
   { id: "recuerdo", label: "Recuerdos", color: "#f59e0b", bg: "bg-amber-100 text-amber-800" },
   { id: "admiracion", label: "Admiro de ti", color: "#8b5cf6", bg: "bg-violet-100 text-violet-700" },
-  { id: "chiste", label: "Chistes internos", color: "#10b981", bg: "bg-emerald-100 text-emerald-700" },
+  //{ id: "chiste", label: "Chistes internos", color: "#10b981", bg: "bg-emerald-100 text-emerald-700" },
   { id: "plan", label: "Planes juntos", color: "#3b82f6", bg: "bg-sky-100 text-sky-700" },
 ];
 
