@@ -150,7 +150,7 @@ export default function App() {
   // Pantalla de Bienvenida Navideña
   if (showWelcome) {
     return (
-      <div className="relative min-h-screen overflow-hidden bg-gradient-to-b from-slate-900 via-rose-950 to-slate-950 text-white flex flex-col items-center justify-center px-6 text-center">
+      <div className="relative min-h-[100dvh] overflow-hidden bg-gradient-to-b from-slate-900 via-rose-950 to-slate-950 text-white flex flex-col items-center justify-center px-6 pb-16 text-center">
         {/* Nieve sutil */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-40">
           {[...Array(18)].map((_, i) => (
@@ -168,7 +168,7 @@ export default function App() {
           ))}
         </div>
 
-        <div className="relative z-10 max-w-sm">
+        <div className="relative z-10 max-w-sm -mt-8">
           <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-rose-500/20 ring-1 ring-rose-300/40">
             <Sparkles className="text-rose-200" size={30} />
           </div>
@@ -273,7 +273,7 @@ export default function App() {
         ) : (
           <section className="flex flex-col items-center">
             {/* Filtro de categorías */}
-            <div className="mb-6 flex w-full gap-2 overflow-x-auto pb-1 no-scrollbar">
+            <div className="mb-6 flex w-full flex-wrap justify-center gap-2">
               {CATEGORIES.map((cat) => {
                 const active = selectedCategory === cat.id;
                 return (
