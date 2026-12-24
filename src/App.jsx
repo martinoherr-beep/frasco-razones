@@ -210,7 +210,7 @@ export default function App() {
             onClick={handleTitleTap}
             className="select-none text-lg font-serif font-semibold text-rose-900 cursor-pointer"
           >
-            El Frasco de Razones
+            El Frasco de Razones para mi amada Teresita 
           </h1>
         )}
 
